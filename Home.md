@@ -10,7 +10,7 @@ Este espacio centraliza toda la especificación técnica, arquitectura del siste
 
 ---
 
-## 🗺️ Mapa de la Documentación
+## Mapa de la Documentación
 
 Usa la siguiente guía para navegar por los componentes del proyecto:
 
