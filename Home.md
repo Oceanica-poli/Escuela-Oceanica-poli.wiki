@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://github.com/Oceanica-poli/Escuela-Oceanica-poli/blob/main/PORTADA.jpg?raw=true" alt="Portada Oceánica" width="100%">
+  <img src="https://github.com/Oceanica-poli/Escuela-Oceanica-poli/blob/master/PORTADA.jpg?raw=true" alt="Portada Oceánica" width="100%">
 </p>
 
 # Documentación Oficial — Academia de Natación Oceánica
